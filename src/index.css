@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-teal: #2EAFAC;
+  --color-brand-magenta: #C62D84;
+  --color-brand-dark: #212121;
+  --color-brand-light: #F9FAFB;
+  --color-brand-gray: #6B7280;
+  
+  --color-code-bg: #F5F7F9;
+  --color-code-comment: #6A737D;
+  --color-code-keyword: #D73A49;
+  --color-code-string: #032F62;
+  --color-code-function: #6F42C1;
+
+  --font-sans: Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif;
+  --font-serif: Merriweather, Georgia, serif;
+  --font-mono: Fira Code, Menlo, Monaco, Courier New, monospace;
+
+  --shadow-soft: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+  --shadow-card: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.025);
+}
+
+@layer base {
+  body {
+    @apply bg-white text-brand-dark antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif font-bold text-brand-dark;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-brand-teal to-brand-magenta;
+  }
+  
+  .code-block {
+    @apply font-mono text-sm bg-code-bg rounded-lg p-4 border border-slate-200 overflow-x-auto;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-slate-100;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-300 rounded-full hover:bg-slate-400 transition-colors;
+}

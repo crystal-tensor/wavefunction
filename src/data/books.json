@@ -1,0 +1,50 @@
+[
+  {
+    "id": "Qiqi_and_the_Cat_Quantum_Reality_Handbook",
+    "title": "Qiqi And The Cat Quantum Reality Handbook",
+    "filename": "Qiqi_and_the_Cat_Quantum_Reality_Handbook.pdf",
+    "path": "/pdfs/Qiqi_and_the_Cat_Quantum_Reality_Handbook.pdf",
+    "category": "joy",
+    "coverColor": "bg-brand-magenta"
+  },
+  {
+    "id": "Qiqi_s_Quantum_Universe_Guide",
+    "title": "Qiqi S Quantum Universe Guide",
+    "filename": "Qiqi_s_Quantum_Universe_Guide.pdf",
+    "path": "/pdfs/Qiqi_s_Quantum_Universe_Guide.pdf",
+    "category": "joy",
+    "coverColor": "bg-brand-magenta"
+  },
+  {
+    "id": "Quantum_Computing_Introduction",
+    "title": "Quantum Computing Introduction",
+    "filename": "Quantum_Computing_Introduction.pdf",
+    "path": "/pdfs/Quantum_Computing_Introduction.pdf",
+    "category": "joy",
+    "coverColor": "bg-brand-magenta"
+  },
+  {
+    "id": "Quantum_Joy_Deutsch_Algorithm",
+    "title": "Quantum Joy Deutsch Algorithm",
+    "filename": "Quantum_Joy_Deutsch_Algorithm.pdf",
+    "path": "/pdfs/Quantum_Joy_Deutsch_Algorithm.pdf",
+    "category": "joy",
+    "coverColor": "bg-brand-magenta"
+  },
+  {
+    "id": "Quantum_Joy_Error_Correction_and_The_Matrix",
+    "title": "Quantum Joy Error Correction And The Matrix",
+    "filename": "Quantum_Joy_Error_Correction_and_The_Matrix.pdf",
+    "path": "/pdfs/Quantum_Joy_Error_Correction_and_The_Matrix.pdf",
+    "category": "joy",
+    "coverColor": "bg-brand-magenta"
+  },
+  {
+    "id": "Quantum_Joy_Errors_and_the_Cat",
+    "title": "Quantum Joy Errors And The Cat",
+    "filename": "Quantum_Joy_Errors_and_the_Cat.pdf",
+    "path": "/pdfs/Quantum_Joy_Errors_and_the_Cat.pdf",
+    "category": "joy",
+    "coverColor": "bg-brand-magenta"
+  }
+]
